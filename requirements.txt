@@ -1,0 +1,14 @@
+# ══════════════════════════════════════════════════
+#  PHOS — Dependencias
+#
+#  Para instalar todo de una vez:
+#      pip install -r requirements.txt
+#
+#  Cuando quieras crecer más adelante puedes agregar:
+#      flask-sqlalchemy   → base de datos
+#      flask-login        → cuentas de usuario
+#      flask-admin        → panel de administración
+#      sendgrid           → emails automáticos
+# ══════════════════════════════════════════════════
+
+flask>=3.0.0
